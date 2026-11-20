@@ -1,0 +1,1 @@
+Open the project repository on GitHub. Use the Kanban board to track tasks. Use GitHub Issues to discuss tasks and report problems.
