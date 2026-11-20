@@ -43,3 +43,8 @@ The Wiki is publicly readable because the repository is public. Only users with 
 ## Getting Started
 
 Read the [Getting Started guide](Getting-Started) to learn how to use the project repository and track tasks.
+
+## Upcoming Events
+
+1. [January Events](https://github.com/stgroupe/Docs/blob/main/Upcoming-Events/January-Events.md)
+2. [February Events](https://github.com/stgroupe/Docs/blob/main/Upcoming-Events/February-Events.md)
