@@ -26,14 +26,9 @@ The goal of Lab 1 is to set up a collaborative workspace for a software developm
 | Azure Artifacts | GitHub Packages |
 | Project Wiki | Repository Wiki |
 
-## Team
+## Project Author
 
-| Member | Role |
-|---|---|
-| Ismael Touré | Project Lead / Developer |
-| To be added | Developer |
-| To be added | Tester |
-| To be added | Technical Writer |
+This is an individual project. See the [project author information](https://github.com/stgroupe/Docs/blob/main/Our-team.md) in the documentation repository.
 
 ## Team Workflow
 
