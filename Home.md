@@ -44,3 +44,7 @@ The goal of Lab 1 is to set up a collaborative workspace for a software developm
 ## Wiki Permissions
 
 The Wiki is publicly readable because the repository is public. Only users with write access to the repository can edit the Wiki.
+
+## Getting Started
+
+Read the [Getting Started guide](Getting-Started) to learn how to use the project repository and track tasks.
