@@ -1,1 +1,2 @@
 Open the project repository on GitHub. Use the Kanban board to track tasks. Use GitHub Issues to discuss tasks and report problems.
+See [Development Environment](Development-Environment) for the system requirements.
