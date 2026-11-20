@@ -1,40 +1,46 @@
 # Projet_Lab1_GenieLogiciel
 
-## Description du projet
-Ce projet est réalisé dans le cadre du cours **« Программная инженерия » (Génie logiciel)** à **RTU MIREA**.
+## Project Description
 
-Le laboratoire n°1 consiste à créer et configurer un espace de travail collaboratif pour une équipe de développement. Le sujet original utilise **Azure DevOps** ; avec l'accord de l'enseignant, il est réalisé sur **GitHub**, qui propose des outils équivalents.
+This project is part of the **Software Engineering** course at **RTU MIREA**.
 
-## Objectifs
-- Créer une organisation et un projet
-- Configurer le profil utilisateur et le projet (avatars, notifications, fuseau horaire)
-- Inviter les membres de l'équipe
-- Mettre en place un tableau Agile pour suivre les tâches
-- Rédiger la documentation du projet (Wiki) et initialiser le dépôt Git
+The goal of Lab 1 is to set up a collaborative workspace for a software development team. This lab was completed using GitHub with the instructor’s approval.
 
-## Correspondance Azure DevOps → GitHub
+## Objectives
+
+- Create a GitHub organization and a project repository.
+- Set up the user profile and configure the project, including profile and project images and notification preferences.
+- Invite team members to collaborate.
+- Set up a Kanban board to track tasks.
+- Initialize the Git repository and document the project in the Wiki.
+
+## Azure DevOps and GitHub Equivalents
+
 | Azure DevOps | GitHub |
 |---|---|
-| Organisation | Organization (`stgroupe`) |
-| Projet | Repository |
-| Boards (Agile) | Projects (Kanban) + Issues |
-| Repos (Git) | Repository Git |
-| Pipelines | GitHub Actions |
-| Artifacts | GitHub Packages |
-| Wiki | Wiki |
+| Organization | Organization (`stgroupe`) |
+| Team project | Repository and linked GitHub Project |
+| Azure Boards | GitHub Projects (Kanban board) and Issues |
+| Azure Repos (Git) | GitHub repository |
+| Azure Pipelines | GitHub Actions |
+| Azure Artifacts | GitHub Packages |
+| Project Wiki | Repository Wiki |
 
-## Équipe
-| Membre | Rôle |
+## Team
+
+| Member | Role |
 |---|---|
-| Ismael Touré | Chef de projet / développeur |
-| (à compléter) | Développeur |
-| (à compléter) | Testeur |
-| (à compléter) | Rédacteur technique |
+| Ismael Touré | Project Lead / Developer |
+| To be added | Developer |
+| To be added | Tester |
+| To be added | Technical Writer |
 
-## Organisation du travail
-- **Méthode :** Agile (tableau Kanban dans GitHub Projects)
-- **Gestion de versions :** Git, branche principale `main`
-- **Communication :** Issues et commentaires GitHub
+## Team Workflow
 
-## Sécurité du Wiki
-La modification du Wiki est réservée aux membres ayant le droit d'écriture sur le dépôt, car le dépôt est public.
+- **Method:** Agile, using a Kanban board in GitHub Projects.
+- **Version control:** Git, with `main` as the default branch.
+- **Communication:** GitHub Issues and comments.
+
+## Wiki Permissions
+
+The Wiki is publicly readable because the repository is public. Only users with write access to the repository can edit the Wiki.
